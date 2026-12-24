@@ -20,11 +20,14 @@
     "type": "git",
     "url": "git+https://github.com/boldandigital/dsh-founder-skills.git"
   },
-  "homepage": "https://github.com/boldandigital/dsh-founder-skills#readme",
+  "homepage": "https://hostsalt.com",
   "bugs": {
     "url": "https://github.com/boldandigital/dsh-founder-skills/issues"
   },
-  "author": "Lars von Hierblau <lars.z@icloud.com>",
+  "author": {
+    "name": "Bold and Digital",
+    "url": "https://boldandigital.com"
+  },
   "files": [
     "skills",
     "install.sh",

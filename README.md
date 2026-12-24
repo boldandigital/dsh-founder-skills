@@ -170,3 +170,7 @@ The upstream pack is written for Claude Code. The port changed:
 
 The licence and permits section points at official pages and says plainly that
 rules differ by place and change. Confirm each one with the authority.
+
+---
+
+Built by [Bold and Digital](https://boldandigital.com) and [HostSalt](https://hostsalt.com). If you like this project, please give it a star on GitHub.
